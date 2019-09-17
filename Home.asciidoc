@@ -1,0 +1,11 @@
+== Welcome to the syspm wiki!
+
+The syspm project is an open source project that seeks to make Model-Based Systems Engineering (MBSE) more accessible and versatile to systems engineers by enabling a package management ecosystem.
+
+=== Concept of Operations (ConOps)
+The syspm project aims to serve two types of stakeholders:
+
+* Systems engineers who wish to publish domain-specific ontologies in SysML v2.
+* Systems engineers who wish to utilize SysML v2 specified domain-specific ontologies in a model-based engineering project.
+
+image::http://www.plantuml.com/plantuml/proxy?cache=no&src=https://gist.github.com/capsulecorplab/431c78ad9affa3841a1699cb18dd304c/raw/syspm-conops.puml[ConOps]
